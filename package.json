@@ -11,6 +11,10 @@
     "preview": "rsbuild preview"
   },
   "dependencies": {
+    "antd": "^6.4.3",
+    "eventemitter3": "^5.0.4",
+    "lucide-react": "^1.17.0",
+    "mitt": "^3.0.1",
     "react": "^19.2.6",
     "react-dom": "^19.2.6"
   },
